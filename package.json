@@ -1,11 +1,11 @@
 {
   "name": "@iflow-mcp/atom-of-thoughts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "main": "index.js",
   "type": "module",
   "bin": {
-    "atom-of-thoughts": "./build/index.js"
+    "atom-of-thoughts": "build/index.js"
   },
   "scripts": {
     "build": "tsc && chmod 755 build/index.js",
